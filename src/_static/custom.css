@@ -1,0 +1,5 @@
+/* Turn "Get Started" button text white on hover */
+.sd-btn.get-started-btn:hover,
+.sd-btn.get-started-btn:focus-visible {
+  color: #ffffff !important;
+}
