@@ -21,7 +21,7 @@ community from all over the world, and is still
 ```{button-ref} install
 :ref-type: doc
 :color: primary
-:class: sd-rounded-pill sd-mr-3
+:class: sd-rounded-pill sd-mr-3 get-started-btn
 
 Get Started
 ```
